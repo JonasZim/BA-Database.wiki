@@ -10,7 +10,7 @@ There are currently no convenient features such as the checkbox on the attribute
 
 Here is a picture with the first checkbox in the header and a checkbox for each attribute.
 
-[[/pictures/GryphonChange.PNG]]
+[[/pictures/GryphonChange.PNG|alt=F02 - Delivery Microdepot]]
 
 The branch of Gryphon with these changes is located here:
 * [Gryphon](https://github.com/bptlab/gryphon/tree/190/db-integration)
